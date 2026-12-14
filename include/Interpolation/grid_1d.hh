@@ -116,7 +116,15 @@ struct Grid1D {
    std::pair<double, double> get_phys_support_weight_aj(size_t index) const
    {
       return _d_info.intervals_phys[_from_idx_to_inter[index]];
-   }
+   } weights
+   size_t size = 0;
+   /// Number of weights (as signed integer)
+   i32 size_li = 0;
+   /// Number of nodes
+   size_t c_size = 0;
+   /// Number of nodes (as signed integer)
+   i32 c_size_li = 0;
+};
 
    /**
     * @brief Get Reference to standard grid for the given weight index
